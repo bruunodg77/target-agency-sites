@@ -12,14 +12,23 @@ Status: conceito pronto
 ## Redesign 07/12/2026
 O Bruno achou a 1ª versão (flor sorridente cartoon, laranja pop neo-brutalista) "muito infantil pra floricultura". Refeito como floricultura premium/editorial com fotos REAIS de flores.
 
+## Ajuste 07/12/2026 (2ª rodada)
+Feedback do Bruno: hero sempre com PNG recortado ANIMADO (foto estática "fica sem graça") e nenhuma imagem pode se repetir. Hero agora usa o buquê recortado animado sobre fundo blush em CSS; cada seção tem imagem própria (ver lista abaixo). hero-bouquet*.webp removidos.
+
+## Imagens (cada uma aparece UMA vez)
+- bouquet-cutout.webp → hero (PNG animado: reveal/escala, flutuação, parallax mouse + scroll, sombra no chão)
+- flor-rosa / flor-girasol / flor-ranunculo / flor-peonia.webp → 4 círculos de "Nuestras flores"
+- tienda.webp → foto em arco de "Qué hacemos" (também og:image e JSON-LD)
+- sombrerera-cutout.webp → seção Encargos (PNG flutuando)
+
 ## Mapa do site
 - index.html
   - Header: wordmark tipográfico "Happyflora" (Cormorant) + "Floristería • Málaga"; nav em pílula creme translúcida; botão de ligar; menu mobile acessível (Esc fecha).
-  - Hero: foto real do buquê (assets/img/hero-bouquet.webp, rosas/girassóis/ranúnculos/eucalipto sobre blush) em tela cheia no desktop com título à esquerda; no mobile texto em cima e foto embaixo. Entrada: foto revela com clip da direita + zoom-out, linhas do título sobem, kicker com linha que se desenha, haste botânica SVG fina desenhando-se (detalhe discreto), parallax suave.
+  - Hero: fundo blush em CSS (gradiente radial, brilhos que respiram, feixes de luz, pétalas discretas caindo) + buquê recortado PNG à direita (mobile: título em cima, buquê embaixo na 1ª dobra); entrada com reveal de baixo + escala, flutuação contínua, parallax com mouse e rolagem; título com linhas que sobem e haste SVG fina se desenhando.
   - Faixa verde-eucalipto com nomes das flores rolando (serif) e folhas amarelas.
-  - Manifesto em serif grande, palavras acendendo conforme o scroll + 4 medalhões circulares com recortes reais do buquê (Rosas, Girasoles, Ranúnculos, Gerberas) que "florescem" (clip circular + zoom).
-  - Qué hacemos: foto em arco (sticky no desktop, revela de baixo) + lista editorial de 6 serviços com linhas que se desenham.
-  - Encargos (fundo verde-eucalipto): buquê recortado PNG real (bouquet-cutout.webp) flutuando, com parallax, entrada subindo e anel dourado que se desenha; 3 passos + botões WhatsApp/Llamar.
+  - Manifesto em serif grande, palavras acendendo conforme o scroll + 4 medalhões circulares com macros reais distintas (Rosas, Girasoles, Ranúnculos, Peonías) que "florescem" (clip circular + zoom/rotação).
+  - Qué hacemos: foto real do interior de uma floricultura em arco (sticky no desktop, revela de baixo) + lista editorial de 6 serviços com linhas que se desenham.
+  - Encargos (fundo verde-eucalipto): caixa de chapéu rosa com rosas e peônias em PNG (sombrerera-cutout.webp) flutuando, com parallax, entrada subindo e anel dourado que se desenha; 3 passos + botões WhatsApp/Llamar.
   - Horario y ubicación: endereço, nota sem horário, Llamar + Cómo llegar; mapa SVG estilizado com rota que se desenha e pino pulsando.
   - CTA blush "¿Para quién son las flores hoy?" + rodapé verde com wordmark gigante.
   - WhatsApp flutuante (wa.me/34654822484). Tudo respeita prefers-reduced-motion.

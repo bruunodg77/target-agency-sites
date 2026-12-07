@@ -69,6 +69,16 @@
     }
   }
   function onScroll(){if(!ticking){ticking=true;requestAnimationFrame(frame)}}
+  /* mouse parallax on hero bouquet */
+  var hm=document.getElementById('heroMouse');
+  if(hm&&!reduce&&window.matchMedia('(pointer:fine)').matches){
+    var hero=hm.closest('.hero');
+    hero.addEventListener('mousemove',function(e){
+      var x=e.clientX/window.innerWidth-.5,y=e.clientY/window.innerHeight-.5;
+      hm.style.transform='translate3d('+(x*-26).toFixed(1)+'px,'+(y*-18).toFixed(1)+'px,0) rotateY('+(x*6).toFixed(1)+'deg)';
+    });
+    hero.addEventListener('mouseleave',function(){hm.style.transform=''});
+  }
   window.addEventListener('scroll',onScroll,{passive:true});
   window.addEventListener('resize',onScroll);
   frame();
